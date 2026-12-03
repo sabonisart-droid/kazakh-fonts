@@ -1,0 +1,27 @@
+#112 | Yanone Kaffeesatz | cyrl 90% | missing cyrl: ҒӨҮҺғөүһ | missing latn: — | Yanone, Cyreal
+#160 | Great Vibes | cyrl 80% | missing cyrl: ӘҒҚҢӨҰҮҺәғқңөұүһ | missing latn: — | Robert Leuschke
+#197 | Sofia Sans | cyrl 80% | missing cyrl: ӘҒҚҢӨҰҮҺәғқңөұүһ | missing latn: — | Lettersoup, Botio Nikoltchev, Ani Petrova
+#277 | STIX Two Text | cyrl 80% | missing cyrl: ӘҒҚҢӨҰҮҺәғқңөұүһ | missing latn: — | Tiro Typeworks, Ross Mills, John Hudson, Paul Hanslow
+#301 | Sofia Sans Condensed | cyrl 80% | missing cyrl: ӘҒҚҢӨҰҮҺәғқңөұүһ | missing latn: — | Lettersoup, Botio Nikoltchev, Ani Petrova
+#354 | El Messiri | cyrl 80% | missing cyrl: ӘҒҚҢӨҰҮҺәғқңөұүһ | missing latn: Ūū | Mohamed Gaber, Jovanny Lemonad
+#395 | Sofia Sans Extra Condensed | cyrl 80% | missing cyrl: ӘҒҚҢӨҰҮҺәғқңөұүһ | missing latn: — | Lettersoup, Botio Nikoltchev, Ani Petrova
+#398 | Alumni Sans | cyrl 80% | missing cyrl: ӘҒҚҢӨҰҮҺәғқңөұүһ | missing latn: — | Robert Leuschke
+#452 | Wix Madefor Display | cyrl 80% | missing cyrl: ӘҒҚҢӨҰҮҺәғқңөұүһ | missing latn: — | Dalton Maag
+#469 | Jura | cyrl 80% | missing cyrl: ӘҒҚҢӨҰҮҺәғқңөұүһ | missing latn: — | Daniel Johnson, Cyreal
+#496 | Wix Madefor Text | cyrl 80% | missing cyrl: ӘҒҚҢӨҰҮҺәғқңөұүһ | missing latn: — | Dalton Maag
+#522 | Bona Nova | cyrl 80% | missing cyrl: ӘҒҚҢӨҰҮҺәғқңөұүһ | missing latn: — | Capitalics, Mateusz Machalski, Andrzej Heidrich
+#533 | Martian Mono | cyrl 80% | missing cyrl: ӘҒҚҢӨҰҮҺәғқңөұүһ | missing latn: — | Roman Shamin, Evil Martians
+#542 | Sofia Sans Semi Condensed | cyrl 80% | missing cyrl: ӘҒҚҢӨҰҮҺәғқңөұүһ | missing latn: — | Lettersoup, Botio Nikoltchev, Ani Petrova
+#544 | Murecho | cyrl 80% | missing cyrl: ӘҒҚҢӨҰҮҺәғқңөұүһ | missing latn: — | Neil Summerour
+#623 | Oranienbaum | cyrl 80% | missing cyrl: ӘҒҚҢӨҰҮҺәғқңөұүһ | missing latn: — | Oleg Pospelov, Jovanny Lemonad
+#672 | Bona Nova SC | cyrl 80% | missing cyrl: ӘҒҚҢӨҰҮҺәғқңөұүһ | missing latn: — | Capitalics, Mateusz Machalski, Andrzej Heidrich
+#703 | Ponomar | cyrl 88% | missing cyrl: ӘҒҚҢҰәғқңұ | missing latn: ĞİŞŪğşū | Aleksandr Andreev
+#880 | Orelega One | cyrl 92% | missing cyrl: ҒҰҺғұһ | missing latn: — | Haruki Wakamatsu
+#1044 | Kablammo | cyrl 98% | missing cyrl: ә | missing latn: — | Vectro Type Foundry, Travis Kochel, Lizy Gershenzon, Daria Cohen, Ethan Cohen
+#1072 | Libertinus Sans | cyrl 88% | missing cyrl: ҒҚҢҰҺғқңұһ | missing latn: — | Philipp H. Poll
+#1341 | Monomakh | cyrl 80% | missing cyrl: ӘҒҚҢӨҰҮҺәғқңөұүһ | missing latn: — | Aleksandr Andreev, Nikita Simmons
+#1474 | Alumni Sans Pinstripe | cyrl 80% | missing cyrl: ӘҒҚҢӨҰҮҺәғқңөұүһ | missing latn: — | Robert Leuschke
+#1573 | Triodion | cyrl 80% | missing cyrl: ӘҒҚҢӨҰҮҺәғқңөұүһ | missing latn: ĞİŞŪğşū | Aleksandr Andreev
+#1590 | Alumni Sans SC | cyrl 80% | missing cyrl: ӘҒҚҢӨҰҮҺәғқңөұүһ | missing latn: — | Robert Leuschke
+#1771 | Shafarik | cyrl 80% | missing cyrl: ӘҒҚҢӨҰҮҺәғқңөұүһ | missing latn: — | Aleksandr Andreev
+#1792 | Pochaevsk | cyrl 80% | missing cyrl: ӘҒҚҢӨҰҮҺәғқңөұүһ | missing latn: ĞİŞŪğşū | Aleksandr Andreev
