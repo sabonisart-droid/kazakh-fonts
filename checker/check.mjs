@@ -9,7 +9,7 @@ const args = process.argv.slice(2);
 const json = args.includes("--json");
 const reqAt = args.indexOf("--require");
 const required = reqAt >= 0 ? (args[reqAt + 1] ?? "").split(",").filter(Boolean) : [];
-const files = args.filter((a, i) => !a.startsWith("--") && i !== reqAt + 1);
+const files = args.filter((a, i) => !a.startsWith("--") && (reqAt < 0 || i !== reqAt + 1));
 
 for (const id of required) {
   if (!SCRIPTS[id]) {
