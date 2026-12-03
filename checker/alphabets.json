@@ -1,0 +1,20 @@
+{
+ "source": "https://kzfont.com/en/developers/",
+ "scripts": {
+  "cyrillic": {
+   "name": "Cyrillic",
+   "letterCount": 42,
+   "letters": "АӘБВГҒДЕЁЖЗИЙКҚЛМНҢОӨПРСТУҰҮФХҺЦЧШЩЪЫІЬЭЮЯаәбвгғдеёжзийкқлмнңоөпрстуұүфхһцчшщъыіьэюя"
+  },
+  "latin2021": {
+   "name": "Latin 2021",
+   "letterCount": 31,
+   "letters": "AÄBDEFGĞHIİJKLMNÑOÖPQRSŞTUŪÜVYZaäbdefgğhıijklmnñoöpqrsştuūüvyz"
+  },
+  "arabic": {
+   "name": "Töte",
+   "letterCount": 34,
+   "letters": "اٵبۆگعدەجزيكقلمنڭوٶپرستۋۇٷفحھچشىٸء"
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "kazakh-font-check",
+  "version": "0.1.0",
+  "description": "Check a font file for every Kazakh letter: Cyrillic (42), Latin 2021 (31) and the Arabic-based töte script (34). Works in CI.",
+  "type": "module",
+  "bin": { "kazakh-font-check": "check.mjs" },
+  "files": ["check.mjs", "coverage.mjs", "alphabets.json", "README.md"],
+  "engines": { "node": ">=20.10" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["kazakh", "fonts", "typography", "cyrillic", "latin", "font-testing"],
+  "homepage": "https://kzfont.com/en/checker/",
+  "license": "MIT",
+  "dependencies": { "fontkit": "3.0.0" }
+}

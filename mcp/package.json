@@ -1,0 +1,32 @@
+{
+  "name": "@kzfont/mcp",
+  "version": "0.1.0",
+  "description": "MCP server for KZfont: find, check and embed fonts that fully support the Kazakh language (Cyrillic, Latin 2021, Arabic-based töte).",
+  "type": "module",
+  "bin": {
+    "kzfont-mcp": "bin/kzfont-mcp.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "mcp",
+    "kazakh",
+    "fonts",
+    "typography"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "fontkit": "3.0.0",
+    "zod": "4.6.7"
+  }
+}
