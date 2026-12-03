@@ -226,7 +226,7 @@
 | [Spectral](https://kzfont.com/en/fonts/spectral/) | serif | **100%** | **100%** | — | OFL-1.1 |
 | [Spectral SC](https://kzfont.com/en/fonts/spectralsc/) | serif | **100%** | **100%** | — | OFL-1.1 |
 | [Tas](https://kzfont.com/en/fonts/tas/) | display | **100%** | 88% | — | OFL-1.1 |
-| [Tehuti](https://kzfont.com/en/fonts/tehuti/) | sans | **100%** | **100%** | — | OFL-1.1 |
+| [Tehuti](https://kzfont.com/en/fonts/tehuti/) | serif | **100%** | **100%** | — | OFL-1.1 |
 | [Tektur](https://kzfont.com/en/fonts/tektur/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [Terminus](https://kzfont.com/en/fonts/terminus/) | mono | **100%** | **100%** | — | OFL-1.1 |
 | [TikTok Sans](https://kzfont.com/en/fonts/tiktoksans/) | sans | **100%** | **100%** | — | OFL-1.1 |

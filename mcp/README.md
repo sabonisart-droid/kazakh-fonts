@@ -14,6 +14,7 @@ Coverage is computed from each font file, letter by letter. All fonts are open-l
 | `get_embed_code` | Ready code for HTML, CSS, Tailwind v4, Next.js (`next/font/local`) or self-hosting |
 | `suggest_pairing` | Body fonts that pair with a heading font, with ready CSS |
 | `transliterate` | Kazakh Cyrillic → Latin 2021 |
+| `render_preview` | Draws text in a catalog font as a PNG image (social post, logo); töte lines right to left; lists missing letters |
 
 ## Setup
 

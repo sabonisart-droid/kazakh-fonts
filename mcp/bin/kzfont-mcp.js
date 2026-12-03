@@ -3,8 +3,9 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { z } from "zod";
-import { SCRIPT_KEYS, checkFile, compactCoverage, embedCode, getFont, searchFonts, suggestPairing } from "../src/catalog.js";
+import { SCRIPT_KEYS, SITE, checkFile, compactCoverage, embedCode, getFont, searchFonts, suggestPairing } from "../src/catalog.js";
 import { toLatin } from "../src/kazakh.js";
+import { renderPng } from "../src/render.js";
 
 const server = new McpServer({ name: "kzfont", version: "0.1.0" });
 
@@ -122,6 +123,47 @@ server.registerTool(
     inputSchema: { text: z.string().min(1).max(10000) },
   },
   async ({ text: input }) => text(toLatin(input)),
+);
+
+const COLOR = /^#[0-9a-fA-F]{6}$/;
+const fontFiles = new Map();
+
+/** Шрифттің негізгі стилінің woff2 файлы (жадта сақталады). */
+async function fontBuffer(data) {
+  const style = data.styles.find((s) => s.style === "normal" && String(s.weight).split(" ").includes("400")) ?? data.styles.find((s) => s.style === "normal") ?? data.styles[0];
+  // Сынақта (KZFONT_API басқа мекенжай) файл да сол жерден алынады
+  const url = style.woff2.replace(/^https:\/\/kzfont\.com/, SITE);
+  if (!fontFiles.has(url)) {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(`font file ${res.status}`);
+    fontFiles.set(url, Buffer.from(await res.arrayBuffer()));
+  }
+  return fontFiles.get(url);
+}
+
+server.registerTool(
+  "render_preview",
+  {
+    title: "Render text as an image",
+    description:
+      "Render text in a KZfont font as a PNG image, e.g. to preview a social media post or a logo. Use \n for new lines; Arabic-script (töte) lines are drawn right to left. Reports characters the font lacks.",
+    inputSchema: {
+      font: z.string().min(1).max(80).describe("Font name or slug"),
+      text: z.string().min(1).max(300).describe("Text to draw"),
+      size: z.number().int().min(12).max(200).default(72).describe("Font size in pixels"),
+      color: z.string().regex(COLOR).default("#0a0a0a").describe("Text color, #rrggbb"),
+      background: z.string().regex(COLOR).default("#ffffff").describe("Background color, #rrggbb"),
+    },
+  },
+  async ({ font, text: input, size, color, background }) => {
+    const data = await getFont(font);
+    if (!data) return notFound(font);
+    const { png, width, height, missing } = renderPng(await fontBuffer(data), input, { size, color, background });
+    const note = missing.length
+      ? `Rendered with ${data.name} (${width}×${height}). Missing in this font, shown empty: ${missing.join(" ")}. Pick a font with 100% coverage via search_fonts.`
+      : `Rendered with ${data.name} (${width}×${height}). Page: ${data.page ?? ""}`;
+    return { content: [{ type: "image", data: png.toString("base64"), mimeType: "image/png" }, { type: "text", text: note }] };
+  },
 );
 
 await server.connect(new StdioServerTransport());
