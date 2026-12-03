@@ -2,7 +2,7 @@
 
 Open-license fonts checked letter by letter for the Kazakh language in all three scripts: **Cyrillic** (42 letters), **Latin 2021** (31 letters) and the Arabic-based **töte** script (34 characters).
 
-**225 font families**, 206 with every Kazakh Cyrillic letter, 201 with full Cyrillic and Latin 2021. Browse and test them at **[kzfont.com](https://kzfont.com)**.
+**253 font families**, 234 with every Kazakh Cyrillic letter, 229 with full Cyrillic and Latin 2021. Browse and test them at **[kzfont.com](https://kzfont.com)**.
 
 > Қазақ тілін үш жазуда (кирилл, латын 2021, төте) әріп-әріппен тексерілген ашық лицензиялы шрифттер. Каталог: [kzfont.com/kk](https://kzfont.com/kk/).
 > Шрифты с открытой лицензией, проверенные по всем казахским буквам. Каталог: [kzfont.com/ru](https://kzfont.com/ru/).
@@ -49,7 +49,7 @@ Replace `montserrat` with any slug from [FONTS.md](FONTS.md) or [data/fonts.json
 | [Merriweather](https://kzfont.com/en/fonts/merriweather/) | serif | **100%** | **100%** | — | OFL-1.1 |
 | [Mulish](https://kzfont.com/en/fonts/mulish/) | sans | **100%** | **100%** | — | OFL-1.1 |
 
-The full list of 225 families: **[FONTS.md](FONTS.md)**.
+The full list of 253 families: **[FONTS.md](FONTS.md)**.
 
 ## Data
 

@@ -1,5 +1,7 @@
 slug,name,category,license,cyrillic,latin2021,arabic,css,page
 adventpro,Advent Pro,sans,OFL-1.1,100,100,0,https://kzfont.com/css/adventpro.css,https://kzfont.com/en/fonts/adventpro/
+adwaitamono,Adwaita Mono,mono,OFL-1.1,100,100,0,https://kzfont.com/css/adwaitamono.css,https://kzfont.com/en/fonts/adwaitamono/
+adwaitasans,Adwaita Sans,sans,OFL-1.1,100,100,0,https://kzfont.com/css/adwaitasans.css,https://kzfont.com/en/fonts/adwaitasans/
 akt,Akt,sans,OFL-1.1,100,100,0,https://kzfont.com/css/akt.css,https://kzfont.com/en/fonts/akt/
 alegreya,Alegreya,serif,OFL-1.1,100,100,0,https://kzfont.com/css/alegreya.css,https://kzfont.com/en/fonts/alegreya/
 alegreyasans,Alegreya Sans,sans,OFL-1.1,100,100,0,https://kzfont.com/css/alegreyasans.css,https://kzfont.com/en/fonts/alegreyasans/
@@ -28,6 +30,11 @@ chirongoroundtc,Chiron GoRound TC,sans,OFL-1.1,100,100,0,https://kzfont.com/css/
 chironheihk,Chiron Hei HK,sans,OFL-1.1,100,100,0,https://kzfont.com/css/chironheihk.css,https://kzfont.com/en/fonts/chironheihk/
 chironsunghk,Chiron Sung HK,serif,OFL-1.1,100,100,0,https://kzfont.com/css/chironsunghk.css,https://kzfont.com/en/fonts/chironsunghk/
 climatecrisis,Climate Crisis,display,OFL-1.1,100,100,0,https://kzfont.com/css/climatecrisis.css,https://kzfont.com/en/fonts/climatecrisis/
+cmubright,CMU Bright,sans,OFL-1.1,100,100,0,https://kzfont.com/css/cmubright.css,https://kzfont.com/en/fonts/cmubright/
+cmuconcrete,CMU Concrete,serif,OFL-1.1,100,100,0,https://kzfont.com/css/cmuconcrete.css,https://kzfont.com/en/fonts/cmuconcrete/
+cmusansserif,CMU Sans Serif,sans,OFL-1.1,100,100,0,https://kzfont.com/css/cmusansserif.css,https://kzfont.com/en/fonts/cmusansserif/
+cmuserif,CMU Serif,serif,OFL-1.1,100,100,0,https://kzfont.com/css/cmuserif.css,https://kzfont.com/en/fonts/cmuserif/
+cmutypewriter,CMU Typewriter Text,mono,OFL-1.1,100,100,0,https://kzfont.com/css/cmutypewriter.css,https://kzfont.com/en/fonts/cmutypewriter/
 comfortaa,Comfortaa,display,OFL-1.1,100,100,0,https://kzfont.com/css/comfortaa.css,https://kzfont.com/en/fonts/comfortaa/
 commissioner,Commissioner,sans,OFL-1.1,100,100,0,https://kzfont.com/css/commissioner.css,https://kzfont.com/en/fonts/commissioner/
 cormorant,Cormorant,serif,OFL-1.1,100,100,0,https://kzfont.com/css/cormorant.css,https://kzfont.com/en/fonts/cormorant/
@@ -38,10 +45,12 @@ cormorantunicase,Cormorant Unicase,serif,OFL-1.1,100,100,0,https://kzfont.com/cs
 cousine,Cousine,mono,OFL-1.1,100,100,0,https://kzfont.com/css/cousine.css,https://kzfont.com/en/fonts/cousine/
 cuprum,Cuprum,sans,OFL-1.1,100,100,0,https://kzfont.com/css/cuprum.css,https://kzfont.com/en/fonts/cuprum/
 didactgothic,Didact Gothic,sans,OFL-1.1,100,100,0,https://kzfont.com/css/didactgothic.css,https://kzfont.com/en/fonts/didactgothic/
+doulossil,Doulos SIL,serif,OFL-1.1,100,100,0,https://kzfont.com/css/doulossil.css,https://kzfont.com/en/fonts/doulossil/
 ebgaramond,EB Garamond,serif,OFL-1.1,100,100,0,https://kzfont.com/css/ebgaramond.css,https://kzfont.com/en/fonts/ebgaramond/
 eirikraude,Eirik Raude,display,OFL-1.1,100,100,0,https://kzfont.com/css/eirikraude.css,https://kzfont.com/en/fonts/eirikraude/
 estedad,Estedad,sans,OFL-1.1,0,100,100,https://kzfont.com/css/estedad.css,https://kzfont.com/en/fonts/estedad/
 exo2,Exo 2,sans,OFL-1.1,100,100,0,https://kzfont.com/css/exo2.css,https://kzfont.com/en/fonts/exo2/
+fantasquesansmono,Fantasque Sans Mono,mono,OFL-1.1,100,100,0,https://kzfont.com/css/fantasquesansmono.css,https://kzfont.com/en/fonts/fantasquesansmono/
 finlandicaheadline,Finlandica Headline,sans,OFL-1.1,100,100,0,https://kzfont.com/css/finlandicaheadline.css,https://kzfont.com/en/fonts/finlandicaheadline/
 finlandicatext,Finlandica Text,sans,OFL-1.1,100,100,0,https://kzfont.com/css/finlandicatext.css,https://kzfont.com/en/fonts/finlandicatext/
 firacode,Fira Code,mono,OFL-1.1,100,100,0,https://kzfont.com/css/firacode.css,https://kzfont.com/en/fonts/firacode/
@@ -49,6 +58,9 @@ firamono,Fira Mono,mono,OFL-1.1,100,100,0,https://kzfont.com/css/firamono.css,ht
 firasans,Fira Sans,sans,OFL-1.1,100,100,0,https://kzfont.com/css/firasans.css,https://kzfont.com/en/fonts/firasans/
 firasanscondensed,Fira Sans Condensed,sans,OFL-1.1,100,100,0,https://kzfont.com/css/firasanscondensed.css,https://kzfont.com/en/fonts/firasanscondensed/
 firasansextracondensed,Fira Sans Extra Condensed,sans,OFL-1.1,100,100,0,https://kzfont.com/css/firasansextracondensed.css,https://kzfont.com/en/fonts/firasansextracondensed/
+firago,FiraGO,sans,OFL-1.1,100,100,100,https://kzfont.com/css/firago.css,https://kzfont.com/en/fonts/firago/
+fixeldisplay,Fixel Display,sans,OFL-1.1,100,100,0,https://kzfont.com/css/fixeldisplay.css,https://kzfont.com/en/fonts/fixeldisplay/
+fixeltext,Fixel Text,sans,OFL-1.1,100,100,0,https://kzfont.com/css/fixeltext.css,https://kzfont.com/en/fonts/fixeltext/
 flowblock,Flow Block,display,OFL-1.1,100,100,0,https://kzfont.com/css/flowblock.css,https://kzfont.com/en/fonts/flowblock/
 flowcircular,Flow Circular,display,OFL-1.1,100,100,0,https://kzfont.com/css/flowcircular.css,https://kzfont.com/en/fonts/flowcircular/
 flowrounded,Flow Rounded,display,OFL-1.1,100,100,0,https://kzfont.com/css/flowrounded.css,https://kzfont.com/en/fonts/flowrounded/
@@ -69,6 +81,7 @@ ibmplexmono,IBM Plex Mono,mono,OFL-1.1,100,100,0,https://kzfont.com/css/ibmplexm
 ibmplexsans,IBM Plex Sans,sans,OFL-1.1,100,100,0,https://kzfont.com/css/ibmplexsans.css,https://kzfont.com/en/fonts/ibmplexsans/
 ibmplexsansarabic,IBM Plex Sans Arabic,sans,OFL-1.1,0,88,100,https://kzfont.com/css/ibmplexsansarabic.css,https://kzfont.com/en/fonts/ibmplexsansarabic/
 ibmplexserif,IBM Plex Serif,serif,OFL-1.1,100,100,0,https://kzfont.com/css/ibmplexserif.css,https://kzfont.com/en/fonts/ibmplexserif/
+inconsolatalgc,Inconsolata LGC,mono,OFL-1.1,100,100,0,https://kzfont.com/css/inconsolatalgc.css,https://kzfont.com/en/fonts/inconsolatalgc/
 inter,Inter,sans,OFL-1.1,100,100,0,https://kzfont.com/css/inter.css,https://kzfont.com/en/fonts/inter/
 intertight,Inter Tight,sans,OFL-1.1,100,100,0,https://kzfont.com/css/intertight.css,https://kzfont.com/en/fonts/intertight/
 iosevkacharon,Iosevka Charon,mono,OFL-1.1,100,100,0,https://kzfont.com/css/iosevkacharon.css,https://kzfont.com/en/fonts/iosevkacharon/
@@ -85,10 +98,15 @@ lack,Lack,display,OFL-1.1,100,100,0,https://kzfont.com/css/lack.css,https://kzfo
 lackline,Lack Line,display,OFL-1.1,100,100,0,https://kzfont.com/css/lackline.css,https://kzfont.com/en/fonts/lackline/
 lateef,Lateef,serif,OFL-1.1,0,88,100,https://kzfont.com/css/lateef.css,https://kzfont.com/en/fonts/lateef/
 lato,Lato,sans,OFL-1.1,100,100,0,https://kzfont.com/css/lato.css,https://kzfont.com/en/fonts/lato/
+liberationmono,Liberation Mono,mono,OFL-1.1,100,100,0,https://kzfont.com/css/liberationmono.css,https://kzfont.com/en/fonts/liberationmono/
+liberationsans,Liberation Sans,sans,OFL-1.1,100,100,0,https://kzfont.com/css/liberationsans.css,https://kzfont.com/en/fonts/liberationsans/
+liberationserif,Liberation Serif,serif,OFL-1.1,100,100,0,https://kzfont.com/css/liberationserif.css,https://kzfont.com/en/fonts/liberationserif/
 libertinusserif,Libertinus Serif,serif,OFL-1.1,100,100,0,https://kzfont.com/css/libertinusserif.css,https://kzfont.com/en/fonts/libertinusserif/
 libertinusserifdisplay,Libertinus Serif Display,display,OFL-1.1,100,100,0,https://kzfont.com/css/libertinusserifdisplay.css,https://kzfont.com/en/fonts/libertinusserifdisplay/
 librefranklin,Libre Franklin,sans,OFL-1.1,100,100,0,https://kzfont.com/css/librefranklin.css,https://kzfont.com/en/fonts/librefranklin/
 lilex,Lilex,mono,OFL-1.1,100,100,0,https://kzfont.com/css/lilex.css,https://kzfont.com/en/fonts/lilex/
+linuxlibertine,Linux Libertine,serif,OFL-1.1,100,100,0,https://kzfont.com/css/linuxlibertine.css,https://kzfont.com/en/fonts/linuxlibertine/
+linuxlibertinedisplay,Linux Libertine Display,display,OFL-1.1,100,100,0,https://kzfont.com/css/linuxlibertinedisplay.css,https://kzfont.com/en/fonts/linuxlibertinedisplay/
 literata,Literata,serif,OFL-1.1,100,100,0,https://kzfont.com/css/literata.css,https://kzfont.com/en/fonts/literata/
 lobster,Lobster,display,OFL-1.1,100,100,0,https://kzfont.com/css/lobster.css,https://kzfont.com/en/fonts/lobster/
 lora,Lora,serif,OFL-1.1,100,100,0,https://kzfont.com/css/lora.css,https://kzfont.com/en/fonts/lora/
@@ -100,12 +118,18 @@ mplus1p,M PLUS 1p,sans,OFL-1.1,100,100,0,https://kzfont.com/css/mplus1p.css,http
 mplusrounded1c,M PLUS Rounded 1c,sans,OFL-1.1,100,100,0,https://kzfont.com/css/mplusrounded1c.css,https://kzfont.com/en/fonts/mplusrounded1c/
 mada,Mada,sans,OFL-1.1,0,100,100,https://kzfont.com/css/mada.css,https://kzfont.com/en/fonts/mada/
 manrope,Manrope,sans,OFL-1.1,88,100,0,https://kzfont.com/css/manrope.css,https://kzfont.com/en/fonts/manrope/
+maplemono,Maple Mono,mono,OFL-1.1,100,100,0,https://kzfont.com/css/maplemono.css,https://kzfont.com/en/fonts/maplemono/
 marmelad,Marmelad,sans,OFL-1.1,100,100,0,https://kzfont.com/css/marmelad.css,https://kzfont.com/en/fonts/marmelad/
 marta,Marta,serif,OFL-1.1,100,100,0,https://kzfont.com/css/marta.css,https://kzfont.com/en/fonts/marta/
 merriweather,Merriweather,serif,OFL-1.1,100,100,0,https://kzfont.com/css/merriweather.css,https://kzfont.com/en/fonts/merriweather/
 miamanueva,Miama Nueva,hand,OFL-1.1,100,100,0,https://kzfont.com/css/miamanueva.css,https://kzfont.com/en/fonts/miamanueva/
 mirza,Mirza,serif,OFL-1.1,0,100,100,https://kzfont.com/css/mirza.css,https://kzfont.com/en/fonts/mirza/
 moderustic,Moderustic,sans,OFL-1.1,100,100,0,https://kzfont.com/css/moderustic.css,https://kzfont.com/en/fonts/moderustic/
+monaspaceargon,Monaspace Argon,mono,OFL-1.1,100,100,0,https://kzfont.com/css/monaspaceargon.css,https://kzfont.com/en/fonts/monaspaceargon/
+monaspacekrypton,Monaspace Krypton,mono,OFL-1.1,100,100,0,https://kzfont.com/css/monaspacekrypton.css,https://kzfont.com/en/fonts/monaspacekrypton/
+monaspaceneon,Monaspace Neon,mono,OFL-1.1,100,100,0,https://kzfont.com/css/monaspaceneon.css,https://kzfont.com/en/fonts/monaspaceneon/
+monaspaceradon,Monaspace Radon,mono,OFL-1.1,100,100,0,https://kzfont.com/css/monaspaceradon.css,https://kzfont.com/en/fonts/monaspaceradon/
+monaspacexenon,Monaspace Xenon,mono,OFL-1.1,100,100,0,https://kzfont.com/css/monaspacexenon.css,https://kzfont.com/en/fonts/monaspacexenon/
 montserrat,Montserrat,sans,OFL-1.1,100,100,0,https://kzfont.com/css/montserrat.css,https://kzfont.com/en/fonts/montserrat/
 montserratalternates,Montserrat Alternates,sans,OFL-1.1,100,100,0,https://kzfont.com/css/montserratalternates.css,https://kzfont.com/en/fonts/montserratalternates/
 montserratunderline,Montserrat Underline,sans,OFL-1.1,100,100,0,https://kzfont.com/css/montserratunderline.css,https://kzfont.com/en/fonts/montserratunderline/
@@ -144,6 +168,7 @@ podkova,Podkova,serif,OFL-1.1,100,100,0,https://kzfont.com/css/podkova.css,https
 poiretonekz,Poiret One KZ,display,OFL-1.1,100,100,0,https://kzfont.com/css/poiretonekz.css,https://kzfont.com/en/fonts/poiretonekz/
 prata,Prata,serif,OFL-1.1,100,88,0,https://kzfont.com/css/prata.css,https://kzfont.com/en/fonts/prata/
 pressstart2p,Press Start 2P,display,OFL-1.1,100,100,0,https://kzfont.com/css/pressstart2p.css,https://kzfont.com/en/fonts/pressstart2p/
+pretendard,Pretendard,sans,OFL-1.1,100,100,0,https://kzfont.com/css/pretendard.css,https://kzfont.com/en/fonts/pretendard/
 ptmono,PT Mono,mono,OFL-1.1,100,100,0,https://kzfont.com/css/ptmono.css,https://kzfont.com/en/fonts/ptmono/
 ptsans,PT Sans,sans,OFL-1.1,100,100,0,https://kzfont.com/css/ptsans.css,https://kzfont.com/en/fonts/ptsans/
 ptsanscaption,PT Sans Caption,sans,OFL-1.1,100,100,0,https://kzfont.com/css/ptsanscaption.css,https://kzfont.com/en/fonts/ptsanscaption/
@@ -188,6 +213,7 @@ scada,Scada,sans,OFL-1.1,100,100,0,https://kzfont.com/css/scada.css,https://kzfo
 scheherazadenew,Scheherazade New,serif,OFL-1.1,0,88,100,https://kzfont.com/css/scheherazadenew.css,https://kzfont.com/en/fonts/scheherazadenew/
 sciencegothic,Science Gothic,sans,OFL-1.1,100,100,0,https://kzfont.com/css/sciencegothic.css,https://kzfont.com/en/fonts/sciencegothic/
 shantellsans,Shantell Sans,display,OFL-1.1,100,100,0,https://kzfont.com/css/shantellsans.css,https://kzfont.com/en/fonts/shantellsans/
+smackdab,Smack Dab,display,OFL-1.1,100,100,0,https://kzfont.com/css/smackdab.css,https://kzfont.com/en/fonts/smackdab/
 snpro,SN Pro,sans,OFL-1.1,100,100,0,https://kzfont.com/css/snpro.css,https://kzfont.com/en/fonts/snpro/
 sourcecodepro,Source Code Pro,mono,OFL-1.1,100,100,0,https://kzfont.com/css/sourcecodepro.css,https://kzfont.com/en/fonts/sourcecodepro/
 sourcesans3,Source Sans 3,sans,OFL-1.1,100,100,0,https://kzfont.com/css/sourcesans3.css,https://kzfont.com/en/fonts/sourcesans3/
@@ -197,6 +223,7 @@ spectralsc,Spectral SC,serif,OFL-1.1,100,100,0,https://kzfont.com/css/spectralsc
 tas,Tas,display,OFL-1.1,100,88,0,https://kzfont.com/css/tas.css,https://kzfont.com/en/fonts/tas/
 tehuti,Tehuti,sans,OFL-1.1,100,100,0,https://kzfont.com/css/tehuti.css,https://kzfont.com/en/fonts/tehuti/
 tektur,Tektur,sans,OFL-1.1,100,100,0,https://kzfont.com/css/tektur.css,https://kzfont.com/en/fonts/tektur/
+terminus,Terminus,mono,OFL-1.1,100,100,0,https://kzfont.com/css/terminus.css,https://kzfont.com/en/fonts/terminus/
 tiktoksans,TikTok Sans,sans,OFL-1.1,100,100,0,https://kzfont.com/css/tiktoksans.css,https://kzfont.com/en/fonts/tiktoksans/
 tinos,Tinos,serif,OFL-1.1,100,100,0,https://kzfont.com/css/tinos.css,https://kzfont.com/en/fonts/tinos/
 tiny5,Tiny5,display,OFL-1.1,100,100,0,https://kzfont.com/css/tiny5.css,https://kzfont.com/en/fonts/tiny5/
@@ -212,6 +239,7 @@ ubuntumono,Ubuntu Mono,mono,UFL-1.0,100,100,0,https://kzfont.com/css/ubuntumono.
 ubuntusans,Ubuntu Sans,sans,UFL-1.0,100,100,0,https://kzfont.com/css/ubuntusans.css,https://kzfont.com/en/fonts/ubuntusans/
 ubuntusansmono,Ubuntu Sans Mono,mono,UFL-1.0,100,100,0,https://kzfont.com/css/ubuntusansmono.css,https://kzfont.com/en/fonts/ubuntusansmono/
 unbounded,Unbounded,sans,OFL-1.1,80,100,0,https://kzfont.com/css/unbounded.css,https://kzfont.com/en/fonts/unbounded/
+unifont,Unifont,mono,OFL-1.1,100,100,100,https://kzfont.com/css/unifont.css,https://kzfont.com/en/fonts/unifont/
 vazirmatn,Vazirmatn,sans,OFL-1.1,0,100,88,https://kzfont.com/css/vazirmatn.css,https://kzfont.com/en/fonts/vazirmatn/
 vga8kz,VGA8 KZ,mono,CC-BY-SA-4.0,100,100,0,https://kzfont.com/css/vga8kz.css,https://kzfont.com/en/fonts/vga8kz/
 viaodalibre,Viaoda Libre,display,OFL-1.1,100,100,0,https://kzfont.com/css/viaodalibre.css,https://kzfont.com/en/fonts/viaodalibre/

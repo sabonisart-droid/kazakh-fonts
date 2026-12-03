@@ -1,10 +1,12 @@
 # All fonts
 
-225 open-license font families with their Kazakh letter coverage. Generated from [kzfont.com](https://kzfont.com); open a font name to test it.
+253 open-license font families with their Kazakh letter coverage. Generated from [kzfont.com](https://kzfont.com); open a font name to test it.
 
 | Font | Category | Cyrillic | Latin 2021 | Töte | License |
 | --- | --- | ---: | ---: | ---: | --- |
 | [Advent Pro](https://kzfont.com/en/fonts/adventpro/) | sans | **100%** | **100%** | — | OFL-1.1 |
+| [Adwaita Mono](https://kzfont.com/en/fonts/adwaitamono/) | mono | **100%** | **100%** | — | OFL-1.1 |
+| [Adwaita Sans](https://kzfont.com/en/fonts/adwaitasans/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [Akt](https://kzfont.com/en/fonts/akt/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [Alegreya](https://kzfont.com/en/fonts/alegreya/) | serif | **100%** | **100%** | — | OFL-1.1 |
 | [Alegreya Sans](https://kzfont.com/en/fonts/alegreyasans/) | sans | **100%** | **100%** | — | OFL-1.1 |
@@ -33,6 +35,11 @@
 | [Chiron Hei HK](https://kzfont.com/en/fonts/chironheihk/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [Chiron Sung HK](https://kzfont.com/en/fonts/chironsunghk/) | serif | **100%** | **100%** | — | OFL-1.1 |
 | [Climate Crisis](https://kzfont.com/en/fonts/climatecrisis/) | display | **100%** | **100%** | — | OFL-1.1 |
+| [CMU Bright](https://kzfont.com/en/fonts/cmubright/) | sans | **100%** | **100%** | — | OFL-1.1 |
+| [CMU Concrete](https://kzfont.com/en/fonts/cmuconcrete/) | serif | **100%** | **100%** | — | OFL-1.1 |
+| [CMU Sans Serif](https://kzfont.com/en/fonts/cmusansserif/) | sans | **100%** | **100%** | — | OFL-1.1 |
+| [CMU Serif](https://kzfont.com/en/fonts/cmuserif/) | serif | **100%** | **100%** | — | OFL-1.1 |
+| [CMU Typewriter Text](https://kzfont.com/en/fonts/cmutypewriter/) | mono | **100%** | **100%** | — | OFL-1.1 |
 | [Comfortaa](https://kzfont.com/en/fonts/comfortaa/) | display | **100%** | **100%** | — | OFL-1.1 |
 | [Commissioner](https://kzfont.com/en/fonts/commissioner/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [Cormorant](https://kzfont.com/en/fonts/cormorant/) | serif | **100%** | **100%** | — | OFL-1.1 |
@@ -43,10 +50,12 @@
 | [Cousine](https://kzfont.com/en/fonts/cousine/) | mono | **100%** | **100%** | — | OFL-1.1 |
 | [Cuprum](https://kzfont.com/en/fonts/cuprum/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [Didact Gothic](https://kzfont.com/en/fonts/didactgothic/) | sans | **100%** | **100%** | — | OFL-1.1 |
+| [Doulos SIL](https://kzfont.com/en/fonts/doulossil/) | serif | **100%** | **100%** | — | OFL-1.1 |
 | [EB Garamond](https://kzfont.com/en/fonts/ebgaramond/) | serif | **100%** | **100%** | — | OFL-1.1 |
 | [Eirik Raude](https://kzfont.com/en/fonts/eirikraude/) | display | **100%** | **100%** | — | OFL-1.1 |
 | [Estedad](https://kzfont.com/en/fonts/estedad/) | sans | — | **100%** | **100%** | OFL-1.1 |
 | [Exo 2](https://kzfont.com/en/fonts/exo2/) | sans | **100%** | **100%** | — | OFL-1.1 |
+| [Fantasque Sans Mono](https://kzfont.com/en/fonts/fantasquesansmono/) | mono | **100%** | **100%** | — | OFL-1.1 |
 | [Finlandica Headline](https://kzfont.com/en/fonts/finlandicaheadline/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [Finlandica Text](https://kzfont.com/en/fonts/finlandicatext/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [Fira Code](https://kzfont.com/en/fonts/firacode/) | mono | **100%** | **100%** | — | OFL-1.1 |
@@ -54,6 +63,9 @@
 | [Fira Sans](https://kzfont.com/en/fonts/firasans/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [Fira Sans Condensed](https://kzfont.com/en/fonts/firasanscondensed/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [Fira Sans Extra Condensed](https://kzfont.com/en/fonts/firasansextracondensed/) | sans | **100%** | **100%** | — | OFL-1.1 |
+| [FiraGO](https://kzfont.com/en/fonts/firago/) | sans | **100%** | **100%** | **100%** | OFL-1.1 |
+| [Fixel Display](https://kzfont.com/en/fonts/fixeldisplay/) | sans | **100%** | **100%** | — | OFL-1.1 |
+| [Fixel Text](https://kzfont.com/en/fonts/fixeltext/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [Flow Block](https://kzfont.com/en/fonts/flowblock/) | display | **100%** | **100%** | — | OFL-1.1 |
 | [Flow Circular](https://kzfont.com/en/fonts/flowcircular/) | display | **100%** | **100%** | — | OFL-1.1 |
 | [Flow Rounded](https://kzfont.com/en/fonts/flowrounded/) | display | **100%** | **100%** | — | OFL-1.1 |
@@ -74,6 +86,7 @@
 | [IBM Plex Sans](https://kzfont.com/en/fonts/ibmplexsans/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [IBM Plex Sans Arabic](https://kzfont.com/en/fonts/ibmplexsansarabic/) | sans | — | 88% | **100%** | OFL-1.1 |
 | [IBM Plex Serif](https://kzfont.com/en/fonts/ibmplexserif/) | serif | **100%** | **100%** | — | OFL-1.1 |
+| [Inconsolata LGC](https://kzfont.com/en/fonts/inconsolatalgc/) | mono | **100%** | **100%** | — | OFL-1.1 |
 | [Inter](https://kzfont.com/en/fonts/inter/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [Inter Tight](https://kzfont.com/en/fonts/intertight/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [Iosevka Charon](https://kzfont.com/en/fonts/iosevkacharon/) | mono | **100%** | **100%** | — | OFL-1.1 |
@@ -90,10 +103,15 @@
 | [Lack Line](https://kzfont.com/en/fonts/lackline/) | display | **100%** | **100%** | — | OFL-1.1 |
 | [Lateef](https://kzfont.com/en/fonts/lateef/) | serif | — | 88% | **100%** | OFL-1.1 |
 | [Lato](https://kzfont.com/en/fonts/lato/) | sans | **100%** | **100%** | — | OFL-1.1 |
+| [Liberation Mono](https://kzfont.com/en/fonts/liberationmono/) | mono | **100%** | **100%** | — | OFL-1.1 |
+| [Liberation Sans](https://kzfont.com/en/fonts/liberationsans/) | sans | **100%** | **100%** | — | OFL-1.1 |
+| [Liberation Serif](https://kzfont.com/en/fonts/liberationserif/) | serif | **100%** | **100%** | — | OFL-1.1 |
 | [Libertinus Serif](https://kzfont.com/en/fonts/libertinusserif/) | serif | **100%** | **100%** | — | OFL-1.1 |
 | [Libertinus Serif Display](https://kzfont.com/en/fonts/libertinusserifdisplay/) | display | **100%** | **100%** | — | OFL-1.1 |
 | [Libre Franklin](https://kzfont.com/en/fonts/librefranklin/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [Lilex](https://kzfont.com/en/fonts/lilex/) | mono | **100%** | **100%** | — | OFL-1.1 |
+| [Linux Libertine](https://kzfont.com/en/fonts/linuxlibertine/) | serif | **100%** | **100%** | — | OFL-1.1 |
+| [Linux Libertine Display](https://kzfont.com/en/fonts/linuxlibertinedisplay/) | display | **100%** | **100%** | — | OFL-1.1 |
 | [Literata](https://kzfont.com/en/fonts/literata/) | serif | **100%** | **100%** | — | OFL-1.1 |
 | [Lobster](https://kzfont.com/en/fonts/lobster/) | display | **100%** | **100%** | — | OFL-1.1 |
 | [Lora](https://kzfont.com/en/fonts/lora/) | serif | **100%** | **100%** | — | OFL-1.1 |
@@ -105,12 +123,18 @@
 | [M PLUS Rounded 1c](https://kzfont.com/en/fonts/mplusrounded1c/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [Mada](https://kzfont.com/en/fonts/mada/) | sans | — | **100%** | **100%** | OFL-1.1 |
 | [Manrope](https://kzfont.com/en/fonts/manrope/) | sans | 88% | **100%** | — | OFL-1.1 |
+| [Maple Mono](https://kzfont.com/en/fonts/maplemono/) | mono | **100%** | **100%** | — | OFL-1.1 |
 | [Marmelad](https://kzfont.com/en/fonts/marmelad/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [Marta](https://kzfont.com/en/fonts/marta/) | serif | **100%** | **100%** | — | OFL-1.1 |
 | [Merriweather](https://kzfont.com/en/fonts/merriweather/) | serif | **100%** | **100%** | — | OFL-1.1 |
 | [Miama Nueva](https://kzfont.com/en/fonts/miamanueva/) | hand | **100%** | **100%** | — | OFL-1.1 |
 | [Mirza](https://kzfont.com/en/fonts/mirza/) | serif | — | **100%** | **100%** | OFL-1.1 |
 | [Moderustic](https://kzfont.com/en/fonts/moderustic/) | sans | **100%** | **100%** | — | OFL-1.1 |
+| [Monaspace Argon](https://kzfont.com/en/fonts/monaspaceargon/) | mono | **100%** | **100%** | — | OFL-1.1 |
+| [Monaspace Krypton](https://kzfont.com/en/fonts/monaspacekrypton/) | mono | **100%** | **100%** | — | OFL-1.1 |
+| [Monaspace Neon](https://kzfont.com/en/fonts/monaspaceneon/) | mono | **100%** | **100%** | — | OFL-1.1 |
+| [Monaspace Radon](https://kzfont.com/en/fonts/monaspaceradon/) | mono | **100%** | **100%** | — | OFL-1.1 |
+| [Monaspace Xenon](https://kzfont.com/en/fonts/monaspacexenon/) | mono | **100%** | **100%** | — | OFL-1.1 |
 | [Montserrat](https://kzfont.com/en/fonts/montserrat/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [Montserrat Alternates](https://kzfont.com/en/fonts/montserratalternates/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [Montserrat Underline](https://kzfont.com/en/fonts/montserratunderline/) | sans | **100%** | **100%** | — | OFL-1.1 |
@@ -149,6 +173,7 @@
 | [Poiret One KZ](https://kzfont.com/en/fonts/poiretonekz/) | display | **100%** | **100%** | — | OFL-1.1 |
 | [Prata](https://kzfont.com/en/fonts/prata/) | serif | **100%** | 88% | — | OFL-1.1 |
 | [Press Start 2P](https://kzfont.com/en/fonts/pressstart2p/) | display | **100%** | **100%** | — | OFL-1.1 |
+| [Pretendard](https://kzfont.com/en/fonts/pretendard/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [PT Mono](https://kzfont.com/en/fonts/ptmono/) | mono | **100%** | **100%** | — | OFL-1.1 |
 | [PT Sans](https://kzfont.com/en/fonts/ptsans/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [PT Sans Caption](https://kzfont.com/en/fonts/ptsanscaption/) | sans | **100%** | **100%** | — | OFL-1.1 |
@@ -193,6 +218,7 @@
 | [Scheherazade New](https://kzfont.com/en/fonts/scheherazadenew/) | serif | — | 88% | **100%** | OFL-1.1 |
 | [Science Gothic](https://kzfont.com/en/fonts/sciencegothic/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [Shantell Sans](https://kzfont.com/en/fonts/shantellsans/) | display | **100%** | **100%** | — | OFL-1.1 |
+| [Smack Dab](https://kzfont.com/en/fonts/smackdab/) | display | **100%** | **100%** | — | OFL-1.1 |
 | [SN Pro](https://kzfont.com/en/fonts/snpro/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [Source Code Pro](https://kzfont.com/en/fonts/sourcecodepro/) | mono | **100%** | **100%** | — | OFL-1.1 |
 | [Source Sans 3](https://kzfont.com/en/fonts/sourcesans3/) | sans | **100%** | **100%** | — | OFL-1.1 |
@@ -202,6 +228,7 @@
 | [Tas](https://kzfont.com/en/fonts/tas/) | display | **100%** | 88% | — | OFL-1.1 |
 | [Tehuti](https://kzfont.com/en/fonts/tehuti/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [Tektur](https://kzfont.com/en/fonts/tektur/) | sans | **100%** | **100%** | — | OFL-1.1 |
+| [Terminus](https://kzfont.com/en/fonts/terminus/) | mono | **100%** | **100%** | — | OFL-1.1 |
 | [TikTok Sans](https://kzfont.com/en/fonts/tiktoksans/) | sans | **100%** | **100%** | — | OFL-1.1 |
 | [Tinos](https://kzfont.com/en/fonts/tinos/) | serif | **100%** | **100%** | — | OFL-1.1 |
 | [Tiny5](https://kzfont.com/en/fonts/tiny5/) | display | **100%** | **100%** | — | OFL-1.1 |
@@ -217,6 +244,7 @@
 | [Ubuntu Sans](https://kzfont.com/en/fonts/ubuntusans/) | sans | **100%** | **100%** | — | UFL-1.0 |
 | [Ubuntu Sans Mono](https://kzfont.com/en/fonts/ubuntusansmono/) | mono | **100%** | **100%** | — | UFL-1.0 |
 | [Unbounded](https://kzfont.com/en/fonts/unbounded/) | sans | 80% | **100%** | — | OFL-1.1 |
+| [Unifont](https://kzfont.com/en/fonts/unifont/) | mono | **100%** | **100%** | **100%** | OFL-1.1 |
 | [Vazirmatn](https://kzfont.com/en/fonts/vazirmatn/) | sans | — | **100%** | 88% | OFL-1.1 |
 | [VGA8 KZ](https://kzfont.com/en/fonts/vga8kz/) | mono | **100%** | **100%** | — | CC-BY-SA-4.0 |
 | [Viaoda Libre](https://kzfont.com/en/fonts/viaodalibre/) | display | **100%** | **100%** | — | OFL-1.1 |
