@@ -3,11 +3,13 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { z } from "zod";
+import { readFileSync } from "node:fs";
 import { SCRIPT_KEYS, SITE, checkFile, compactCoverage, embedCode, getFont, searchFonts, suggestPairing } from "../src/catalog.js";
 import { toLatin } from "../src/kazakh.js";
 import { renderPng } from "../src/render.js";
 
-const server = new McpServer({ name: "kzfont", version: "0.1.0" });
+const { version } = JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8"));
+const server = new McpServer({ name: "kzfont", version });
 
 const text = (value) => ({ content: [{ type: "text", text: typeof value === "string" ? value : JSON.stringify(value, null, 2) }] });
 const fail = (message) => ({ isError: true, content: [{ type: "text", text: message }] });

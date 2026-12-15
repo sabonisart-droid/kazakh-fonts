@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.sabonisart-droid/kzfont",
+  "title": "KZfont",
+  "description": "Find, check and embed fonts with full Kazakh support: Cyrillic, Latin 2021 and Arabic-based töte.",
+  "websiteUrl": "https://kzfont.com/en/developers/",
+  "repository": {
+    "url": "https://github.com/sabonisart-droid/kazakh-fonts",
+    "source": "github",
+    "subfolder": "mcp"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@kzfont/mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
