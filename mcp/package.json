@@ -2,6 +2,13 @@
   "name": "@kzfont/mcp",
   "version": "0.1.0",
   "description": "MCP server for KZfont: find, check and embed fonts that fully support the Kazakh language (Cyrillic, Latin 2021, Arabic-based töte).",
+  "homepage": "https://kzfont.com/en/developers/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sabonisart-droid/kazakh-fonts.git",
+    "directory": "mcp"
+  },
+  "bugs": "https://github.com/sabonisart-droid/kazakh-fonts/issues",
   "type": "module",
   "bin": {
     "kzfont-mcp": "bin/kzfont-mcp.js"
